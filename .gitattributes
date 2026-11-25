@@ -1,5 +1,5 @@
 # Asset web noconsole — blob git normali, NIENTE git-lfs.
-# Canon: bashscripts/ai/wiki/rules/no-git-lfs.md
+# Canon: bashscripts/ai/wiki/rules/git-workflow.md
 # Sui binari solo `binary !filter` (mai !merge/!diff/!text).
 
 * text=auto
